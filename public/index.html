@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Inventory System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>📦 Product Inventory System</h1>
+
+  <button onclick="loadProducts()">Load Products</button>
+
+  <h3>Add Product</h3>
+  <input id="name" placeholder="Name">
+  <input id="category" placeholder="Category">
+  <input id="price" placeholder="Price">
+  <input id="stock" placeholder="Stock">
+  <button onclick="addProduct()">Add</button>
+
+  <h3>Products</h3>
+  <ul id="list"></ul>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
